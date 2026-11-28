@@ -1,7 +1,7 @@
 # fluid-sim
 
 By Wade Cheng, Liam Walker. Project webpage URL at
-<https://wade-cheng.github.io/fluid-sim.>
+<https://wade-cheng.github.io/fluid-sim>.
 
 ## Summary
 
