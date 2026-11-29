@@ -83,6 +83,14 @@ well as Gates cluster GPUs.
 
 ### Week of Nov 29
 
+- (November 28, Liam) Added benchmarking mode to program which allows for control of the
+  following parameters: (1) number of trials (this is chosen so that we can take several samples
+  and average them out so that we do not end up with outliers); (2) number of simulation steps (
+  this lets us directly control how many iterations of our fluid simulation loop we perform and
+  through control of this parameter, we can observe how the performance of the program changes);
+  (3) warmup steps (this is done so that we can collect data that does not measure the impact of
+  startup, if we so choose). TBD: what varying of initial parameters we will use to tease out
+  insights about the parallelization potential of our program.
 ### Week of Dec 6
 
 - Final Project Report (due Thursday, Dec 10th, 11:59pm)
