@@ -91,6 +91,12 @@ well as Gates cluster GPUs.
   (3) warmup steps (this is done so that we can collect data that does not measure the impact of
   startup, if we so choose). TBD: what varying of initial parameters we will use to tease out
   insights about the parallelization potential of our program.
+
+- (November 30, Liam) After completing the sequential implementation, have parallelized the
+  density and pressure calculation across destination particles using thread-level parallelism.
+
+- (December 1, Liam) TODO: Create small, medium, and large sized benchmarks for our fluid simulation.
+  Parallelize another component of the sim, such as collision detection.
 ### Week of Dec 6
 
 - Final Project Report (due Thursday, Dec 10th, 11:59pm)
