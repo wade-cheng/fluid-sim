@@ -95,8 +95,12 @@ well as Gates cluster GPUs.
 - (November 30, Liam) After completing the sequential implementation, have parallelized the
   density and pressure calculation across destination particles using thread-level parallelism.
 
-- (December 1, Liam) TODO: Create small, medium, and large sized benchmarks for our fluid simulation.
-  Parallelize another component of the sim, such as collision detection.
+- (December 1, Liam) Added files for benchmarking and functionality testing. For primary scale
+  benchmarking, we have small, medium, and large lattices with initial velocities of zero. The
+  number of particles in the small lattice is 256 (16 x 16 grid), medium lattice is 1024 (32 x
+  32 grid), and large lattice is 4096 (64 x 64 grid). This gives us an opportunity to check the
+  performance of our simulator across orders of magnitude. We also include tests of neighbor
+  checking, gravity, and boundary checking.
 ### Week of Dec 6
 
 - Final Project Report (due Thursday, Dec 10th, 11:59pm)
