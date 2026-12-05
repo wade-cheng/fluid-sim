@@ -101,6 +101,11 @@ well as Gates cluster GPUs.
   32 grid), and large lattice is 4096 (64 x 64 grid). This gives us an opportunity to check the
   performance of our simulator across orders of magnitude. We also include tests of neighbor
   checking, gravity, and boundary checking.
+
+- (December 4, Liam) Changed approach for checking for neighbors. Instead of having to check
+  all pairs of coordinates, we superimpose a grid of squares onto our 2D space and check 
+  membership in neighboring cells. Also changed some constant values for more optimal simulation.
+  Changes make for significant speedup.
 ### Week of Dec 6
 
 - Final Project Report (due Thursday, Dec 10th, 11:59pm)
