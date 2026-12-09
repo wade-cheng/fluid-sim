@@ -106,6 +106,14 @@ well as Gates cluster GPUs.
   all pairs of coordinates, we superimpose a grid of squares onto our 2D space and check 
   membership in neighboring cells. Also changed some constant values for more optimal simulation.
   Changes make for significant speedup.
+
+- (December 6, Liam) Added shared memory parallelism through threads for the computation of forces
+  acting on particles. Approach demonstrated more ability to parallelize than previous approaches.
+
+- (December 8, Liam) Added shared memory parallelism through threads for the integration step in the
+  computation. Want to add GPU parallelization next, as the problem has several phases that are essentially
+  embarrassingly parallel. Also added a test file with over 10,000 particles to better demonstrate the
+  potential for speedup in large workloads.
 ### Week of Dec 6
 
 - Final Project Report (due Thursday, Dec 10th, 11:59pm)
