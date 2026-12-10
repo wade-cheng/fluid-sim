@@ -120,8 +120,8 @@ well as Gates cluster GPUs.
 
 - (December 9, Liam) Added CUDA/GPU implementation and tested program performance on machine with an
   RTX 2060 Super / Intel i7-9700k.
-### Week of Dec 6
 
+- (December 10, Liam) Added additional GPU and CPU statistics and figures to the final project report.
 - Final Project Report (due Thursday, Dec 10th, 11:59pm)
 
 ```{toctree}
