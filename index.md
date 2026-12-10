@@ -117,6 +117,9 @@ well as Gates cluster GPUs.
   computation. Want to add GPU parallelization next, as the problem has several phases that are essentially
   embarrassingly parallel. Also added a test file with over 10,000 particles to better demonstrate the
   potential for speedup in large workloads.
+
+- (December 9, Liam) Added CUDA/GPU implementation and tested program performance on machine with an
+  RTX 2060 Super / Intel i7-9700k.
 ### Week of Dec 6
 
 - Final Project Report (due Thursday, Dec 10th, 11:59pm)
